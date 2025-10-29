@@ -1,0 +1,10 @@
+services:
+  tomcat8:
+    build: .
+    container_name: tomcat8
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./webapps:/usr/local/tomcat/webapps/ROOT
+    environment:
+      - TZ=America/Sao_Paulo

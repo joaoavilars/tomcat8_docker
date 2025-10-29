@@ -1,0 +1,5 @@
+<Context antiResourceLocking="false" privileged="true" >
+    <!-- Libera acesso remoto ao Tomcat Manager -->
+    <Valve className="org.apache.catalina.valves.RemoteAddrValve"
+           allow=".*" />
+</Context>
